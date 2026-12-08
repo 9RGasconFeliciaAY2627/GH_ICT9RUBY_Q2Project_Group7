@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | O.B. Montessori Center</title>
+
+    <!-- CSS (shared styles first, then this page's own file) -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<div>
+
+<!-- NAVBAR (same as the other pages) -->
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container-fluid">
+    <img id="logo" src="https://storage.googleapis.com/oa_disk001/obgreenhills/65/documents/1768434887-159.png" alt="OBMC logo">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="enroll.html">Enrollment</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Members</a></li>
+      </ul>
+      <form class="d-flex">
+        <button class="btn btn-primary" type="button">My Portal</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<br>
+<h1 class="contact-title"><b>Contact Us</b></h1>
+<br>
+<p class="start contact-intro">Have a question about admissions, programs, or campus visits? Send us a message or reach the campus nearest you.</p>
+
+<div style="border: 2px;" class="border"></div>
+<br>
+
+<!-- CONTACT FORM -->
+<h2 class="contact-heading"><b>Send a Message</b></h2>
+<div class="container contact-form-wrap">
+  <form id="contactForm" novalidate>
+    <div class="mb-3">
+      <label for="name" class="form-label">Full name</label>
+      <input type="text" class="form-control" id="name" required>
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" required>
+    </div>
+    <div class="mb-3">
+      <label for="campus" class="form-label">Campus</label>
+      <select class="form-select" id="campus" required>
+        <option value="" selected>Choose a campus</option>
+        <option>Angeles</option>
+        <option>Greenhills</option>
+        <option>Fairview</option>
+        <option>Las Piñas</option>
+        <option>St. Ana</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label for="message" class="form-label">Message</label>
+      <textarea class="form-control" id="message" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Send message</button>
+    <div id="formStatus" class="mt-3" role="status"></div>
+  </form>
+</div>
+
+<div style="border: 2px;" class="border"></div>
+<br>
+
+<!-- CAMPUS CONTACT LIST -->
+<h2 class="contact-heading"><b>Our Campuses</b></h2>
+<div class="container">
+  <div class="row g-3 justify-content-center">
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="campus-card">
+        <h5><b>Angeles</b></h5>
+        <p>Address: (add address)</p>
+        <p>Phone: (add number)</p>
+        <p>Email: (add email)</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="campus-card">
+        <h5><b>Greenhills</b></h5>
+        <p>Address: (add address)</p>
+        <p>Phone: (add number)</p>
+        <p>Email: (add email)</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="campus-card">
+        <h5><b>Fairview</b></h5>
+        <p>Address: (add address)</p>
+        <p>Phone: (add number)</p>
+        <p>Email: (add email)</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="campus-card">
+        <h5><b>Las Piñas</b></h5>
+        <p>Address: (add address)</p>
+        <p>Phone: (add number)</p>
+        <p>Email: (add email)</p>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6 col-lg-4">
+      <div class="campus-card">
+        <h5><b>St. Ana</b></h5>
+        <p>Address: (add address)</p>
+        <p>Phone: (add number)</p>
+        <p>Email: (add email)</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+<br>
+
+<footer class="bg-dark text-white text-center p-3">
+  <p class="mb-0">©2026 O.B Montessori Center All Rights Reserved.</p>
+</footer>
+
+</div>
+
+<script>
+  // Simple front-end validation (no backend yet)
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var status = document.getElementById('formStatus');
+    var ok = ['name', 'email', 'campus', 'message'].every(function (id) {
+      return document.getElementById(id).value.trim() !== '';
+    });
+    if (!ok) {
+      status.className = 'mt-3 text-warning';
+      status.textContent = 'Please fill in every field before sending.';
+      return;
+    }
+    status.className = 'mt-3 text-success';
+    status.textContent = 'Message sent. We will reply by email.';
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
