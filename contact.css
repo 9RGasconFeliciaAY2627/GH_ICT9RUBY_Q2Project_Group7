@@ -1,26 +1,26 @@
-.contact-title {
+.contact-title{
     text-align: center;
     color: rgb(165, 205, 212);
 }
 
-.contact-heading {
+.contact-heading{
     color: rgb(165, 205, 212);
     margin-bottom: 20px;
 }
 
-.contact-intro {
+.contact-intro{
     color: rgb(241, 243, 246);
     max-width: 640px;
     margin: 0 auto;
 }
 
-.contact-form-wrap {
+.contact-form-wrap{
     max-width: 600px;
     color: rgb(241, 243, 246);
     margin-bottom: 30px;
 }
 
-.campus-card {
+.campus-card{
     height: 100%;
     padding: 16px 20px;
     border: 1px solid rgb(165, 205, 212);
@@ -28,11 +28,11 @@
     color: rgb(241, 243, 246);
 }
 
-.campus-card h5 {
+.campus-card h5{
     color: rgb(212, 224, 245);
     text-align: left;
 }
 
-.campus-card p {
+.campus-card p{
     margin-bottom: 4px;
 }
