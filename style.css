@@ -1,3 +1,23 @@
+#logo {
+    width: 10%;
+}
+
+body {
+    background-image: url(https://i.pinimg.com/736x/fb/24/5a/fb245a2d27cbd2063342a8ddd766dafe.jpg);
+}
+
+h1 {
+    text-align: center;
+    color: rgb(14, 14, 99);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h4 {
+    text-align: center;
+    color: rgb(14, 14, 99);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 .start {
     text-align: center;
     color: rgb(14, 14, 99);
